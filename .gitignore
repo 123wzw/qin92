@@ -1,0 +1,44 @@
+cmake-build*/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.pyd
+*.dll
+*.exe
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Data
+workspace/
+datasets/
+checkpoints/
+*.npz
+*.nerproj
+*.nerproj.lock
+
+# Logs
+*.log
+logs/
+
+# Python venv
+venv/
+.venv/
+env/
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/

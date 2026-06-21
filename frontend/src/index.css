@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: rgb(22 27 34);
+  color: rgb(227 232 240);
+  user-select: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgb(22 27 34);
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(58 66 80);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(84 96 116);
+}
+
+.panel-title {
+  @apply px-3 py-2 text-xs font-semibold uppercase tracking-wider text-subtext border-b border-border;
+}
+
+.panel-body {
+  @apply p-3 text-sm;
+}
+
+.property-row {
+  @apply grid grid-cols-3 gap-2 items-center py-1.5;
+}
+
+.property-label {
+  @apply text-subtext text-xs;
+}
+
+.btn {
+  @apply px-3 py-1.5 rounded text-xs font-medium transition-colors;
+}
+.btn-primary {
+  @apply bg-accent text-black hover:bg-accent/80;
+}
+.btn-ghost {
+  @apply bg-surface hover:bg-border;
+}
+.btn-danger {
+  @apply bg-red-600 hover:bg-red-700;
+}
+input[type="text"],
+input[type="number"],
+select {
+  @apply bg-surface border border-border rounded px-2 py-1 text-sm w-full outline-none focus:border-accent;
+}
+
+input[type="range"] {
+  @apply w-full accent-accent;
+}
